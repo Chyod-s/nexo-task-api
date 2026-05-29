@@ -154,3 +154,4 @@ VITE_API_URL=https://<seu-app>.fly.dev
 ## Licença
 
 Este projeto está licenciado sob a [MIT License](./LICENSE).
+
