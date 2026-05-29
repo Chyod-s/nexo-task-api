@@ -4,3 +4,4 @@ dist
 prisma/migrations/
 prisma/migration_lock.toml
 .env
+.claude
