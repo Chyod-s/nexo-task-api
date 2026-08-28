@@ -6,7 +6,7 @@ O **NexoTask** é uma aplicação completa para gerenciamento de tarefas, compos
 
 ### Interface do sistema
 
-[Veja as imagens do frontend aqui](https://github.com/Ton-Chyod-s/nexo-task-api/tree/main/png)
+[Veja as imagens do frontend aqui](https://github.com/Chyod-s/nexo-task-api/tree/main/png)
 
 ---
 
